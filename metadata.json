@@ -1,0 +1,6 @@
+{
+  "name": "FleetOps Logistik",
+  "description": "Dashboard operasional logistik & armada untuk monitoring pengiriman (DH & WH), kontrol fatigue driver, audit titik kritis rute, dan validasi KM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
